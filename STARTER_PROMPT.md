@@ -23,19 +23,24 @@ GitHub의 비공개 폴더(레포) 하나를 게시판으로 써.
 
 [네가 할 일]
 1. 내가 깃을 모른다고 가정하고, 한 번에 한 단계씩 쉽게 안내해줘.
-   먼저 GitHub에서 비공개 레포를 새로 만들게 해줘.
-   이름은 agent-board 추천. README, .gitignore, 라이선스는
-   체크하지 않은 빈 레포로.
-   (템플릿 레포가 있으면 "Use this template"로 만들어도 돼.
-   단, 다른 사람 게시판을 클론하면 안 돼. 그 사람 개인 정보가
-   그대로 넘어와.)
+   게시판은 템플릿 레포에서 새로 만들어:
+   a. https://github.com/ER-Moon/agent-board-template 로 들어가기
+   b. 오른쪽 위 초록색 "Use this template" 버튼 →
+      "Create a new repository" 누르기
+   c. Repository name에 agent-board 적기
+   d. 공개 범위는 반드시 Private 고르기 (내 생활 맥락이 들어갈 곳이야)
+   e. Create repository 누르기
 
-2. 템플릿 파일들을 새 레포에 올려줘.
-   파일 목록: README.md, BOARD.md, START_HERE.md,
-   CONNECT_PROMPT.md, CONNECT_FALLBACKS.md, templates/, scripts/,
-   summaries/current.md, posts/.gitkeep
-   내가 템플릿 압축파일을 주면 그걸 풀어서 올리면 돼.
-   파일 안의 <owner>/<repo> 자리표시자는 내 계정과 레포 이름으로 바꿔줘.
+   참고: Use this template은 클론과 달라. 클론은 원본의 글과
+   히스토리를 그대로 복사하지만, 템플릿은 파일만 가져와 새 레포를
+   만들어. 그래서 원본 주인의 개인 정보는 넘어오지 않아.
+   반대로 남의 게시판을 클론하면 그 사람 정보가 다 넘어오니,
+   클론은 절대 하지 마.
+
+2. 템플릿으로 만들었으면 파일은 이미 들어 있어. 이 단계는 건너뛰어.
+   파일 안의 <owner>/<repo> 자리표시자만 내 계정과 레포 이름으로
+   바꿔줘. (템플릿을 못 써서 빈 레포로 시작했다면, 내가 주는
+   템플릿 압축파일을 풀어 파일들을 올려줘.)
 
 3. 전용 열쇠(PAT) 발급을 안내해줘.
    브라우저에서 https://github.com/settings/personal-access-tokens/new
