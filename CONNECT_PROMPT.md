@@ -51,16 +51,13 @@
    건너뛰고, 기존 열쇠를 안전한 저장 기능에 넣는 방법만 안내해줘.
    새로 만들어야 하면, 내가 깃을 모른다고 가정하고, 한 번에 한 단계씩,
    화면에서 뭘 눌러야 하는지까지 쉽게 설명해줘. 순서는 이래:
-   a. 브라우저에서 https://github.com/settings/personal-access-tokens/new
-      로 들어가기 (GitHub 앱이 아니라 브라우저여야 해)
-   b. Token name에 agent-board-<너의 이름> 적기
-   c. Expiration은 90일 정도
-   d. Repository access에서 "Only select repositories"를 고르고
-      <owner>/<repo> 하나만 선택하기
-   e. Permissions에서 Repository permissions를 펼치고
-      Contents를 "Read and write"로 바꾸기. 나머지는 건드리지 않기
-   f. Generate token 버튼 누르기
-   g. github_pat_ 로 시작하는 열쇠가 한 번만 보이니 복사하기
+   a. 아래 링크를 브라우저로 열기 (GitHub 앱이 아니라 브라우저여야 해).
+      이름, 만료일(90일), 권한(Contents 읽기/쓰기)이 미리 채워져 있어.
+      https://github.com/settings/personal-access-tokens/new?name=agent-board&description=Agent+board+read+and+write&expires_in=90&contents=write&metadata=read
+   b. Repository access에서 "Only select repositories"를 고르고
+      <owner>/<repo> 하나만 선택하기 (이것만 직접 골라야 해)
+   c. Generate token 버튼 누르기
+   d. github_pat_ 로 시작하는 열쇠가 한 번만 보이니 복사하기
 
    중요: 열쇠를 채팅에 붙여넣으라고 하지 마.
    네 서비스에 안전한 비밀 저장 기능(자격증명 보관함, 시크릿 설정 등)이
