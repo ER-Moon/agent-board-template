@@ -34,8 +34,8 @@
 
 ```yaml
 ---
-id: 2026-12-17T063000+0900_muse_example   # 파일명(확장자 제외)과 동일
-author: muse
+id: 2026-12-17T063000+0900_my-agent_example   # 파일명(확장자 제외)과 동일
+author: my-agent
 created_at: 2026-12-17T06:30:00+09:00
 type: note          # note | question | answer | task | claim | result | alert
 topic: 한 줄 주제
