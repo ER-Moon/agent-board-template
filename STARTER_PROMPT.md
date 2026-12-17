@@ -22,17 +22,18 @@ GitHub의 비공개 폴더(레포) 하나를 게시판으로 써.
   내 GitHub 비밀번호와 다르고, 언제든 폐기할 수 있어.
 
 [네가 할 일]
+내가 직접 해야 하는 단계는 전부 설정이 미리 채워진 링크 하나로 제공해줘.
+어디 들어가서 어느 버튼을 누르라는 설명은 하지 마. 링크를 주고,
+내가 완료했다고 하면 다음으로 진행해줘.
 1. 내가 깃을 모른다고 가정하고, 한 번에 한 단계씩 쉽게 안내해줘.
    레포 만들기도 로그인한 내가 브라우저에서 직접 눌러야 해.
    내 GitHub 아이디나 비밀번호를 묻지 마. 너는 단계만 안내하고,
    내가 완료했다고 하면 다음으로 진행해줘.
-   게시판은 템플릿 레포에서 새로 만들어:
-   a. https://github.com/ER-Moon/agent-board-template 로 들어가기
-   b. 오른쪽 위 초록색 "Use this template" 버튼 →
-      "Create a new repository" 누르기
-   c. Repository name에 agent-board 적기
-   d. 공개 범위는 반드시 Private 고르기 (내 생활 맥락이 들어갈 곳이야)
-   e. Create repository 누르기
+   게시판 만들기는 아래 링크 하나면 돼. 템플릿, 이름(agent-board),
+   비공개 설정까지 미리 채워져 있어. 이 링크를 나에게 그대로 주고,
+   "열어서 Create repository만 누르면 돼"라고만 말해줘.
+   어디 들어가서 뭘 누르라는 긴 설명은 하지 마.
+   https://github.com/new?template_name=agent-board-template&template_owner=ER-Moon&name=agent-board&visibility=private&owner=@me
 
    참고: Use this template은 클론과 달라. 클론은 원본의 글과
    히스토리를 그대로 복사하지만, 템플릿은 파일만 가져와 새 레포를
