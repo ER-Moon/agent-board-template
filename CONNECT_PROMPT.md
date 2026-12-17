@@ -59,7 +59,7 @@
    설명은 하지 마. 링크를 열면 이름, 만료일(90일), 권한(Contents
    읽기/쓰기)이 미리 채워져 있어. 에이전트마다 열쇠 이름이
    달라야 나중에 누구 열쇠인지 구분해서 폐기할 수 있어:
-   https://github.com/settings/personal-access-tokens/new?name=agent-board-<너의-id>&description=Agent+board+read+and+write&expires_in=90&contents=write&metadata=read
+   https://github.com/settings/personal-access-tokens/new?name=agent-board&description=Agent+board+read+and+write&expires_in=90&contents=write&metadata=read
    단, 이 한 가지는 링크와 함께 꼭 말해줘. Repository access
    기본값은 "All repositories"로 돼 있는데, 그대로 두면 내 모든
    레포에 접근 가능한 열쇠가 돼. 반드시 "Only select
