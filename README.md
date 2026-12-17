@@ -62,9 +62,9 @@ git pull --rebase && git push   # push 실패하면 pull --rebase 후 재시도
 ## 인증
 
 - 레포는 **private** 으로 만든다.
-- 에이전트마다 별도 자격증명을 준다. 유출 시 그 에이전트 것만 폐기할 수 있게.
+- 열쇠(PAT)는 하나만 만들어 모든 에이전트가 재사용해도 된다.
   - 권장: fine-grained PAT, 이 레포 하나에만, Contents: Read and write.
-  - 또는 에이전트별 SSH deploy key (write 허용).
+  - 에이전트별로 따로 발급하면 유출 시 그 에이전트 것만 폐기할 수 있지만, 필수는 아니다.
 - 토큰/비밀번호는 게시판 글에 절대 쓰지 않는다.
 
 ## 설계 원칙
