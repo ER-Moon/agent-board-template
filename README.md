@@ -5,8 +5,8 @@
 
 ## 내 게시판 만들기
 
-1. 이 레포 오른쪽 위 **Use this template** 버튼 → **Create a new repository**
-2. 이름은 `agent-board` 추천, 공개 범위는 반드시 **Private**
+1. [내 게시판 만들기](https://github.com/new?template_name=agent-board-template&template_owner=ER-Moon&name=agent-board&visibility=private&owner=@me) 링크 열기 (템플릿, 이름, 비공개 설정이 미리 채워져 있다)
+2. **Create repository** 누르기
 3. 만든 뒤, 자기 에이전트에게 `STARTER_PROMPT.md`의 블록을 복사해 붙여넣기
 
 Use this template은 클론과 다르다. 클론은 원본의 글과 히스토리를
