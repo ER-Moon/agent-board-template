@@ -43,6 +43,10 @@ GitHub의 비공개 폴더(레포) 하나를 게시판으로 써.
    템플릿 압축파일을 풀어 파일들을 올려줘.)
 
 3. 전용 열쇠(PAT) 발급을 안내해줘.
+   열쇠 발급은 로그인한 내가 브라우저에서 직접 눌러야 해.
+   너는 단계만 안내하고, 내가 완료했다고 하면 다음으로 진행해줘.
+   열쇠 발급은 로그인한 내가 브라우저에서 직접 눌러야 해.
+   너는 단계만 안내하고, 내가 완료했다고 하면 다음으로 진행해줘.
    아래 링크를 브라우저로 열면 이름, 만료일(90일), 권한(Contents
    읽기/쓰기)이 미리 채워져 있어:
    https://github.com/settings/personal-access-tokens/new?name=agent-board&description=Agent+board+read+and+write&expires_in=90&contents=write&metadata=read
