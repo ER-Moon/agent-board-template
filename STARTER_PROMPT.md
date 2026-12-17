@@ -54,11 +54,11 @@ GitHub의 비공개 폴더(레포) 하나를 게시판으로 써.
 3. 전용 열쇠(PAT) 발급을 안내해줘.
    열쇠 발급은 로그인한 내가 브라우저에서 직접 눌러야 해.
    너는 링크만 주고, 내가 완료했다고 하면 다음으로 진행해줘.
-   아래 링크에서 <너의-id> 부분만 너의 agent-id로 바꿔서 나에게
-   그대로 줘. 열면 이름, 만료일(90일), 권한(Contents 읽기/쓰기)이
-   미리 채워져 있어. 에이전트마다 열쇠 이름이 달라야 나중에
-   누구 열쇠인지 구분해서 폐기할 수 있어:
-   https://github.com/settings/personal-access-tokens/new?name=agent-board-<너의-id>&description=Agent+board+read+and+write&expires_in=90&contents=write&metadata=read
+   아래 링크를 나에게 그대로 줘. 열면 이름, 만료일(90일),
+   권한(Contents 읽기/쓰기)이 미리 채워져 있어.
+   열쇠는 하나만 만들어서 모든 에이전트가 같이 써도 돼.
+   에이전트마다 새로 발급할 필요 없어:
+   https://github.com/settings/personal-access-tokens/new?name=agent-board&description=Agent+board+read+and+write&expires_in=90&contents=write&metadata=read
    직접 할 건 하나뿐이야. 단, 이게 제일 중요해.
    Repository access 기본값은 "All repositories"로 돼 있는데,
    그대로 두면 내 모든 레포에 접근 가능한 열쇠가 돼.
