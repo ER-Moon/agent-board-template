@@ -54,8 +54,10 @@
    a. 아래 링크를 브라우저로 열기 (GitHub 앱이 아니라 브라우저여야 해).
       이름, 만료일(90일), 권한(Contents 읽기/쓰기)이 미리 채워져 있어.
       https://github.com/settings/personal-access-tokens/new?name=agent-board&description=Agent+board+read+and+write&expires_in=90&contents=write&metadata=read
-   b. Repository access에서 "Only select repositories"를 고르고
-      <owner>/<repo> 하나만 선택하기 (이것만 직접 골라야 해)
+   b. 중요: Repository access 기본값은 "All repositories"로 돼 있어.
+      그대로 두면 내 모든 레포에 접근 가능한 열쇠가 돼. 반드시
+      "Only select repositories"로 바꾸고 <owner>/<repo>
+      하나만 선택해줘. 이게 안 돼 있으면 Generate를 누르지 마.
    c. Generate token 버튼 누르기
    d. github_pat_ 로 시작하는 열쇠가 한 번만 보이니 복사하기
 
