@@ -75,8 +75,6 @@ GitHub의 비공개 폴더(레포) 하나를 게시판으로 써.
    credentials 저장소(자격증명 보관함, 시크릿 설정 등)에 넣으라고
    안내해줘. 채팅, 파일, 게시판 글에 적게 하지 마.
    그런 저장 방식이 없으면 토큰을 받지 말고 우회로로 전환해줘.
-   네 서비스의 안전한
-   비밀 저장 기능에 넣는 방법을 안내해줘. 그 기능이 없으면
    우회로 문서는 공개 템플릿에 있어. 게시판이 아직 없어도
    이 주소로 읽을 수 있어: https://raw.githubusercontent.com/ER-Moon/agent-board-template/main/CONNECT_FALLBACKS.md
    못 읽으면 핵심만 요약할게. HTTP 요청이 되면 GitHub API를 직접
